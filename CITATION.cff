@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "CoarseCut: Graph Coarsening Operators for Efficient Training-Free Semantic Segmentation at the Edge"
+authors:
+  - family-names: Narayan
+    given-names: Ishan
+    affiliation: "CSIR-CSIO, Chandigarh; AcSIR"
+  - family-names: Poddar
+    given-names: Shashi
+    affiliation: "CSIR-CSIO, Chandigarh; AcSIR"
+repository-code: "https://github.com/novoblake/CoarseCut"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Graph Coarsening Operators for Efficient Training-Free Semantic Segmentation at the Edge"
+  authors:
+    - family-names: Narayan
+      given-names: Ishan
+    - family-names: Poddar
+      given-names: Shashi
+  collection-title: "IEEE International Conference on Intelligent Computing and Systems at the Edge (ICEdge)"
+  year: 2026
