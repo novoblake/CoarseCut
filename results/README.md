@@ -7,4 +7,4 @@
 | `spectral_preservation/` | Per-image ARI between full-graph and coarse-graph partitions, first 50 images, R = 3 | Spectral-preservation analysis |
 
 `mIoU` is the many-to-one majority assignment used in the paper; `mIoU_hungarian` (one-to-one matching) is reported for reference only.
-Note: the desktop summary's `tag` field reads `desktop_a6000`, while the paper reports an RTX A4000. [CONFIRM the GPU and correct either the tag or the text before publishing.]
+
