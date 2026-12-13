@@ -1,0 +1,42 @@
+{
+  "method": "tascs",
+  "protocol": "voc21",
+  "images": 1449,
+  "mIoU": 51.21346445928354,
+  "pixel_acc": 0.8822023388539794,
+  "mIoU_majority": 51.21346445928354,
+  "mIoU_hungarian": 68.40680027818506,
+  "overcluster": 200,
+  "median_nodes": 567.0,
+  "median_segments": 30.0,
+  "median_times_s": {
+    "feature": 0.6423275005072355,
+    "coarsen": 0.5510764010250568,
+    "spectral": 1.644360100850463,
+    "lift": 4.730001091957092e-05,
+    "total": 2.8398388996720314
+  },
+  "config": {
+    "voc_root": "./data",
+    "out": "runs/tascs_r4",
+    "method": "tascs",
+    "model": "dinov2_vitb14",
+    "input_size": 896,
+    "device": "cuda",
+    "conn": 8,
+    "alpha": 4.0,
+    "kappa": 2.0,
+    "gamma": 1.0,
+    "threshold": 0.15,
+    "rounds": 4,
+    "target_ratio": 0.0,
+    "alpha_q": 6.0,
+    "tau": 0.35,
+    "max_segments": 30,
+    "protocol": "voc21",
+    "overcluster": 200,
+    "limit": 0,
+    "spectral": false,
+    "seed": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "tag": "desktop_a6000",
+  "device": "cuda",
+  "model": "dinov2_vitb14",
+  "input_size": 896,
+  "method": "tascs",
+  "rounds": 3,
+  "n": 30,
+  "power_backend": "nvidia_smi",
+  "latency_s": {
+    "median": 3.546330349519849,
+    "p95": 3.7625227340497074
+  },
+  "stage_median_s": {
+    "feature": 0.6367753501981497,
+    "coarsen": 0.516665798611939,
+    "spectral": 1.850428600795567,
+    "lift": 2.0650215446949005e-05
+  },
+  "spectral_fraction": 0.5236283381416165,
+  "throughput_img_s": 0.2819816264819756,
+  "peak_mem_mb": 266.283008,
+  "power_w": {
+    "median": 36.15711842105263,
+    "p95": 38.19526842105263
+  },
+  "energy_j_per_img": {
+    "median": 125.17230840772098,
+    "p95": 138.320622003091
+  }
+}
